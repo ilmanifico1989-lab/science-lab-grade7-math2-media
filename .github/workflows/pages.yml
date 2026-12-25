@@ -28,7 +28,7 @@ jobs:
       - name: Download and extract site from Google Drive
         run: |
           mkdir -p site
-          curl -L "https://drive.usercontent.google.com/download?id=1-dCkO7ccX8oWWtAsVUYwQpoRtYxuXDKy&export=download&confirm=t" -o site.zip
+          curl -L "https://drive.usercontent.google.com/download?id=1xyRdVQyRwgf1eGDZHB6AVlSiSDJBEMPJ&export=download&confirm=t" -o site.zip
           unzip -q site.zip -d site
           ls -la site
       - name: Upload artifact
